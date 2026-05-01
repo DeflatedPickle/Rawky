@@ -4,7 +4,7 @@ plugins {
 
 dependencies {
 	implementation 'org.fusesource.jansi:jansi:1.18'
-	implementation "com.dorkbox:SystemTray:4.1"
+	implementation "com.dorkbox:SystemTray:4.4"
 	implementation 'io.github.sanyarnd:app-locker:1.1.2'
 
 	// Default theme
