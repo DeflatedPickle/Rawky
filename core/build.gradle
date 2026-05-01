@@ -15,7 +15,7 @@ dependencies {
 	api 'com.github.Vatuu:discord-rpc:1.6.2'
 	api 'me.xdrop:fuzzywuzzy:1.4.0'
 	api "blue.endless:jankson:1.2.1"
-	api 'org.jooq:joor-java-8:0.9.14'
+	api 'org.jooq:joor-java-8:0.9.15'
 	api 'com.github.renatoathaydes:kunion:0bd9cbfe38'
 	// api 'org.javassist:javassist:3.28.0-GA'
 	// api 'io.herrera.kevin:resource:1.1.0'
