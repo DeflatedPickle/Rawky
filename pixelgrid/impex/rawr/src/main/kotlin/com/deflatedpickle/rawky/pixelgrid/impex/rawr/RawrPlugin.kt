@@ -82,7 +82,7 @@ object RawrPlugin : Exporter, Opener {
     override fun open(file: File) =
         when (file.extension) {
             "rawr" -> {
-                // TODO: remove dependancy on jankson
+                // TODO: remove dependency on jankson
                 CellProvider.current =
                     CellProvider.registry[jankson.load(file).get(String::class.java, "cellProvider")!!]!!
                 val doc = Haruhi.json.decodeFromString(RawkyDocument::class.serializer(), file.readText())
